@@ -1,5 +1,10 @@
 If your RPi attached to the home router or any other device behind NAT, then you won't be able to access it from the internet. To solve this, you need to configure dynamic DNS (DDNS) either on router or in r2cloud.
 
+Prerequisites:
+
+  * understand what [DDNS](https://en.wikipedia.org/wiki/Dynamic_DNS) is
+  * [port forwarding](https://github.com/dernasherbrezon/r2cloud/wiki/Port-forwarding) configured
+
 Here is the links on how to configure DDNS on various routers:
 - [Linksys](https://www.linksys.com/fi/support-article?articleNum=142585)
 - [TP-Link](http://www.tp-link.com/us/faq-297.html)
