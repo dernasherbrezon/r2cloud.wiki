@@ -28,14 +28,14 @@
 
  - User could setup hostname for external access
  - Local requests (from the same subnet) will work
+ - By default self-signed certificate created
  - If host specified, then [Let's Encrypt](https://letsencrypt.org) certificate will be issued
    * renew will be executed 1 week before expiration
    * [acme4j](https://github.com/shred/acme4j) is used for communicating with letsencrypt.org
 
 ### Housekeeping
 
- - rotate logs: daily
- - keep logs: gzipped for the last 30 days
+ - output logs into journald
 
 ### Status
 
@@ -46,8 +46,7 @@
    * Load average 1m
  - draw time-based charts:
    * last hour, week, month
- - show log
-   * log file will be rotated daily, old logs gzipped and stored for 1 month
+
 
 # Integrations
 
@@ -61,7 +60,7 @@
  - web ui: 
    * Java SE Embedded profile compact1
    * Web server: [nanohttpd](https://github.com/NanoHttpd/nanohttpd)
-   * Templating engine: [jtwig](http://jtwig.org)
+   * UI: [vue.js](https://vuejs.org)
    * SSL termination: [nginx](https://www.nginx.com)
    * SSL: [Let's Encrypt](https://letsencrypt.org)
  - ADS-B decoder: [dump1090](https://github.com/mutability/dump1090)
