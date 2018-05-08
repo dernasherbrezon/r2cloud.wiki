@@ -14,8 +14,7 @@
       * domain
  - SSL
    * domain 
- - Integration with r2cloud.ru
-   * configure secret API key to send data
+
  
 ### Distribution
 
@@ -56,6 +55,11 @@
  - once internet connection restored, data will be uploaded
 
 ### [opensky-network](https://github.com/dernasherbrezon/r2cloud/wiki/Opensky-network-integration)
+
+### [r2cloud.ru](https://r2cloud.ru)
+
+ - configure secret API key to send data
+ - each observation sent to r2cloud
 
 # Technologies
 
