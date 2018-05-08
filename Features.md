@@ -14,6 +14,8 @@
       * domain
  - SSL
    * domain 
+ - Integration with r2cloud.ru
+   * configure secret API key to send data
  
 ### Distribution
 
