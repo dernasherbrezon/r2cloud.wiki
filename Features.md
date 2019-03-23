@@ -54,8 +54,6 @@
  - if internet is not available, then data will be stored locally with configured retension period
  - once internet connection restored, data will be uploaded
 
-### [opensky-network](https://github.com/dernasherbrezon/r2cloud/wiki/Opensky-network-integration)
-
 ### [r2cloud.ru](https://r2cloud.ru)
 
  - configure secret API key to send data
@@ -69,7 +67,6 @@
    * UI: [vue.js](https://vuejs.org)
    * SSL termination: [nginx](https://www.nginx.com)
    * SSL: [Let's Encrypt](https://letsencrypt.org)
- - ADS-B decoder: [dump1090](https://github.com/mutability/dump1090)
  - APT: [wxtoimg](http://www.wxtoimg.com)
  - RTL-SDR: [rtl-sdr](http://osmocom.org/projects/sdr/wiki/rtl-sdr)
  - logging: java.util.logging
