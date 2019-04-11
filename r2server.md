@@ -4,7 +4,7 @@
 
 Registration is open and available for everyone.
 
-![pic](pic.png)
+![r2server register](images/r2server-register.png)
 
 Once account created, go to the "Configuration" -> "Base stations" menu.
 
