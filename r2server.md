@@ -28,7 +28,7 @@ Enter an Api Key. Optionally select "Upload spectogram". This will slightly incr
 
 If everything is configured correctly, then the base station will send the following data:
 
-* Observations. Even if observation was not successful (i.e. no data), observation attempt will be uploaded. It will contain the same information as in r2cloud-ui.
+* Observations. Even if observation was not successful (i.e. no data), observation attempt will be uploaded. It will contain the same information as in [r2cloud-ui](http://github.com/dernasherbrezon/r2cloud-ui).
 * Metrics. 
 * (Optional) spectogram.
 
@@ -36,6 +36,6 @@ If everything is configured correctly, then the base station will send the follo
 
 ![spectogram](images/r2server-spectogram.png)
 
-Metrics could be accessed from the "Configuration" -> "Base stations". They have the same data as in r2cloud-ui.
+Metrics could be accessed from the "Configuration" -> "Base stations". They have the same data as in [r2cloud-ui](http://github.com/dernasherbrezon/r2cloud-ui).
 
 ![r2cloud metrics](images/r2server-metrics.png)
