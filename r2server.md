@@ -8,17 +8,17 @@ Registration is open and available for everyone.
 
 Once account created, go to the "Configuration" -> "Base stations" menu.
 
-![pic](pic.png)
+![r2server base stations](images/r2server-basestation.png)
 
 Click on "Submit" and add new base station.
 
-![pic](pic.png)
+![add new base station](images/r2server-addbasestation.png)
 
 You can give any meaningful name for the base station and (optional) coordinates. Once base station created, it will be assigned an "Api Key". This is secret api key, which should NOT be shared with anyone. This api key will be used by the base station to send data to r2server. 
 
 Open r2cloud base station UI and go to the "Configuration" -> "R2Server"
 
-![pic](pic.png)
+![configure r2cloud](images/r2cloud-configure.png)
 
 Enter an Api Key. Optionally select "Upload spectogram". This will slightly increase outgoing traffic from the base station, but could greatly help with result analysis.
 
@@ -30,10 +30,10 @@ If everything is configured correctly, then the base station will send the follo
 * Metrics. 
 * (Optional) spectogram.
 
-![pic](pic.png)
+![observation](images/r2server-data.png)
 
-![pic](pic.png)
+![spectogram](images/r2server-spectogram.png)
 
 Metrics could be accessed from the "Configuration" -> "Base stations". They have the same data as in r2cloud-ui.
 
-![pic](pic.png)
+![r2cloud metrics](images/r2server-metrics.png)
