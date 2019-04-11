@@ -16,6 +16,8 @@ Click on "Submit" and add new base station.
 
 You can give any meaningful name for the base station and (optional) coordinates. Once base station created, it will be assigned an "Api Key". This is secret api key, which should NOT be shared with anyone. This api key will be used by the base station to send data to r2server. 
 
+![r2server api key](images/r2server-apikey.png)
+
 Open r2cloud base station UI and go to the "Configuration" -> "R2Server"
 
 ![configure r2cloud](images/r2cloud-configure.png)
