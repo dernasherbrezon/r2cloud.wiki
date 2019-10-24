@@ -54,7 +54,7 @@
  - if internet is not available, then data will be stored locally with configured retension period
  - once internet connection restored, data will be uploaded
 
-### [r2cloud.ru](https://r2cloud.ru)
+### [r2server.ru](https://r2server.ru)
 
  - configure secret API key to send data
  - each observation sent to r2cloud
