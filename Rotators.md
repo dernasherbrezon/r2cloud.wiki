@@ -30,7 +30,7 @@ Put the model which corresponds to your rotator. To get the list of all supporte
 rotctld --list
 ```
 
-Make sure rotator is connect and start the service:
+Make sure rotator is physically connected and start the service:
 
 ```bash
 sudo systemctl start rotctrld
