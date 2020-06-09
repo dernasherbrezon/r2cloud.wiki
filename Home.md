@@ -4,7 +4,9 @@ This guide will walkthrough on how to start your own r2cloud base station.
 
 ## Assemble
 
-Go to the [[Bill-of-materials|Bill-of-materials]] page and get the required components.
+Go to the [[Bill-of-materials|Bill-of-materials]] page and get the required components. 
+
+Optionally configure [[rotator|Rotators]].
 
 ## Installation
 
