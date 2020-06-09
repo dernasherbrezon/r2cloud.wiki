@@ -30,6 +30,12 @@ Put the model which corresponds to your rotator. To get the list of all supporte
 rotctld --list
 ```
 
+Make sure rotator is connect and start the service:
+
+```bash
+sudo systemctl start rotctrld
+```
+
 Once the daemon is running, configure r2cloud
 
 ## r2cloud configuration
