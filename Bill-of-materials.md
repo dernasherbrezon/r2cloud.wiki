@@ -22,6 +22,19 @@ RTL-SDR from rtl-sdr.com has very good characteristics:
 
 ## Raspberrypi
 
-r2cloud supports all raspberrypi versions. Even including the first one. Some sellers offer full set which includes: raspberrypi, sd card, case, charger.
+r2cloud supports RaspberryPI: 2,3 and 3+ versions. I.e. all with ARMv7 architecture. Check architecture with the command:
+
+```bash
+cat /proc/cpuinfo|grep ARM
+```
+
+It should output:
+
+```
+model name	: ARMv7 Processor rev 4 (v7l)
+...
+```
+
+Some sellers offer full set which includes: raspberrypi, sd card, case, charger.
 * [AliExpress](https://www.aliexpress.com/item/Raspberry-Pi-3-Model-B-Plus-Kit-16-32GB-SD-Card-Fan-2-5A-Switch-Power/32881234527.html)
 * [Amazon](https://www.amazon.co.uk/gp/product/B01CD5VC92/ref=ppx_yo_dt_b_asin_title_o03_s00?ie=UTF8&psc=1)
