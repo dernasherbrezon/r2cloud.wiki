@@ -22,7 +22,7 @@ RTL-SDR from rtl-sdr.com has very good characteristics:
 
 ## Raspberrypi
 
-r2cloud supports RaspberryPI: 2,3 and 3+ versions. I.e. all with ARMv7 architecture. Check architecture with the command:
+r2cloud supports RaspberryPI: 2,3,3+ and 4 versions. I.e. all with ARMv7 architecture. Check architecture with the command:
 
 ```bash
 cat /proc/cpuinfo|grep ARM
