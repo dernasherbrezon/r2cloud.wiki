@@ -21,6 +21,8 @@ RTL-SDR from rtl-sdr.com has very good characteristics:
 * [AliExpress](https://www.aliexpress.com/item/RTL-SDR-Blog-V3-RTL2832U-1PPM-TCXO-HF-BiasT-SMA-Software-Defined-Radio/32964091985.html)
 
 PlutoSDR (Optional):
+
+By default is disabled. See [the guide](https://github.com/dernasherbrezon/r2cloud/wiki/PlutoSDR) on how to enable.
 * [Amazon](https://www.amazon.co.uk/ADALM-PLUTO-Software-Defined-Learning-PlutoSDR/dp/B079VXXKXR)
 
 ## Raspberrypi
