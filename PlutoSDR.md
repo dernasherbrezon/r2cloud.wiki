@@ -11,13 +11,13 @@ sudo apt-get install plutosdr
 
 ## Configure
 
-Configuration is manual. Just edit the r2cloud configuration at: ```~/.r2cloud```. Add the following line:
+Configuration is manual. Edit it at: ```~/.r2cloud``` and add the following line:
 
 ```
 satellites.sdr=plutosdr
 ```
 
-This will override default.
+This will override default sdr.
 
 Don't forget to change the gain. RTL-SDR is working on much lower gain levels so it's better to change to 0.0 (auto) for PlutoSDR.
 
