@@ -13,12 +13,15 @@ PL259 Male to SMA Male. Length should be specific to installation. The shorter c
 * [Amazon](https://www.amazon.co.uk/gp/product/B01M5KG81X/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&psc=1)
 * [AliExpress](https://www.aliexpress.com/item/LMR195-Cable-1m-SMA-Female-Male-to-N-Male-Plug-RF-Coaxial-Extension-Jumper-Cable-LMR195/32798955930.html?spm=a2g0s.9042311.0.0.27424c4dJycuU7)
 
-## RTL-SDR
+## SDR
 
 RTL-SDR from rtl-sdr.com has very good characteristics:
 * [Amazon](https://www.amazon.com/dp/B0129EBDS2/ref=as_li_ss_tl?ie=UTF8&linkCode=sl1&tag=rsv0f-20&linkId=9806dfa291f74f7cdb49e2cfbe3d34eb)
 * [rtl-sdr.com](https://www.rtl-sdr.com/buy-rtl-sdr-dvb-t-dongles/)
 * [AliExpress](https://www.aliexpress.com/item/RTL-SDR-Blog-V3-RTL2832U-1PPM-TCXO-HF-BiasT-SMA-Software-Defined-Radio/32964091985.html)
+
+PlutoSDR (Optional):
+* [Amazon](https://www.amazon.co.uk/ADALM-PLUTO-Software-Defined-Learning-PlutoSDR/dp/B079VXXKXR)
 
 ## Raspberrypi
 
