@@ -15,12 +15,14 @@ PL259 Male to SMA Male. Length should be specific to installation. The shorter c
 
 ## SDR
 
+### RTL-SDR
+
 RTL-SDR from rtl-sdr.com has very good characteristics:
 * [Amazon](https://www.amazon.com/dp/B0129EBDS2/ref=as_li_ss_tl?ie=UTF8&linkCode=sl1&tag=rsv0f-20&linkId=9806dfa291f74f7cdb49e2cfbe3d34eb)
 * [rtl-sdr.com](https://www.rtl-sdr.com/buy-rtl-sdr-dvb-t-dongles/)
 * [AliExpress](https://www.aliexpress.com/item/RTL-SDR-Blog-V3-RTL2832U-1PPM-TCXO-HF-BiasT-SMA-Software-Defined-Radio/32964091985.html)
 
-PlutoSDR (Optional):
+### PlutoSDR
 
 By default is disabled. See [the guide](https://github.com/dernasherbrezon/r2cloud/wiki/PlutoSDR) on how to enable.
 * [Amazon](https://www.amazon.co.uk/ADALM-PLUTO-Software-Defined-Learning-PlutoSDR/dp/B079VXXKXR)
