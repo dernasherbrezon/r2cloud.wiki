@@ -12,6 +12,12 @@ Optionally configure [[rotator|Rotators]].
 
 Go to the [README](https://github.com/dernasherbrezon/r2cloud#installation) and check "Installation" section. It will help setup required software.
 
+## Supported SDR hardware
+
+* rtl-sdr
+* [[PlutoSDR| PlutoSDR]]
+* rtl-sdr via [[sdr-server|sdr-server]]
+
 ## Complete
 
 Run everything together for couple of days and check results. Observations are scheduled automatically, you can select the required satellites from the list:
