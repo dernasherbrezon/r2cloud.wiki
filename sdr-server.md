@@ -17,6 +17,20 @@ Configuration is manual. Edit it at: ~/.r2cloud and add/change the following lin
 satellites.sdr=sdrserver
 ```
 
+Switch unix user from root to pi for sdr-server service:
+
+```
+sudo systemctl edit sdr-server
+```
+
+Add the following lines:
+
+```
+[Service]
+User=pi
+Group=pi
+```
+
 Make sure sdr-server is running:
 
 ```
