@@ -9,7 +9,8 @@ RTL-SDR is configured by default with a very reasonable options. However it is p
 Some systems might have several RTL-SDR dongles attached. In order to select which one to use, device index should be specified. By default r2cloud uses index 0. But it is possible to change that in the local override. First check the RTL-SDR devices available and their indices using the command:
 
 ```
-rtl_test -t
+#: rtl_test -t
+
 Found 1 device(s):
   0:  Realtek, RTL2838UHIDIR, SN: 00000001
 ```
