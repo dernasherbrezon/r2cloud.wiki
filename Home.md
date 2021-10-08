@@ -14,7 +14,7 @@ Go to the [README](https://github.com/dernasherbrezon/r2cloud#installation) and 
 
 ## Supported SDR hardware
 
-* rtl-sdr
+* [[rtl-sdr| RTL SDR]]
 * [[PlutoSDR| PlutoSDR]]
 * rtl-sdr via [[sdr-server|sdr-server]]
 
