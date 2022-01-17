@@ -2,14 +2,14 @@
 * omni-directional antenna
 * rtl-sdr
 
-## Installation
+## Install
 
 ```
 sudo apt-get update
 sudo apt-get install sdr-server
 ```
 
-## Configuration
+## Configure
 
 Configuration is manual. Edit it at: ~/.r2cloud and add/change the following line:
 
