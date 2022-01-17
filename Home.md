@@ -17,6 +17,7 @@ Go to the [README](https://github.com/dernasherbrezon/r2cloud#installation) and 
 * [[rtl-sdr| RTL SDR]]
 * [[PlutoSDR| PlutoSDR]]
 * rtl-sdr via [[sdr-server|sdr-server]]
+* [[LoRa|LoRa]]
 
 ## Complete
 
