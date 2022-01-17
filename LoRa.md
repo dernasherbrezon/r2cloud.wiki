@@ -1,6 +1,6 @@
 r2cloud supports LoRa-based communication. It uses [r2lora](https://github.com/dernasherbrezon/r2lora) to control LoRa transceiver on ESP32 boards. For more information about supported boards and how to install them please read [r2lora documentation](https://github.com/dernasherbrezon/r2lora/blob/main/README.md).
 
-## Configuration
+## Configure
 
 Edit user-specific configuration at ```~/.r2cloud``` and add the following lines:
 
