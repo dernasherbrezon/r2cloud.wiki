@@ -38,12 +38,29 @@ sudo systemctl start rotctrld
 
 Once the daemon is running, configure r2cloud
 
-## r2cloud configuration
+## UI configuration
 
-Go to Configuration -> General
+It is possible to configure default rotator for rtl-sdr 0 via GUI. Go to Configuration -> General
 
 ![Screen Shot 2020-06-09 at 4 53 50 PM](https://user-images.githubusercontent.com/1614424/84170652-d0d70400-aa71-11ea-9fc6-95137cc34fc8.png)
 
 Set correct host and port of rotctrld, check "Enabled" and click "Save".
 
-If everything is configured correctly, then the rotator will be activated on the next satellite pass. With default settings r2cloud will check every 1000ms if satellite within tolerance both axis. If satellite left the region, then the rotator will be adjusted to current satellite position.
+If everything is configured correctly, then the rotator will be activated on the next satellite pass. With default settings r2cloud will check every 1000ms if satellite within tolerance both axis. If satellite leave the region, then the rotator will be adjusted to current satellite position.
+
+## Manual configuration
+
+Each r2cloud device can have its own rotator and corresponding configuration. It is possible to have different rotator type for each device. Add the following configuration to ```~/.r2cloud```:
+
+```
+<device prefix>.<device id>.rotctrld.hostname=
+<device prefix>.<device id>.rotctrld.port=
+<device prefix>.<device id>.rotctrld.timeout=
+<device prefix>.<device id>.rotator.tolerance=
+<device prefix>.<device id>.rotator.cycleMillis=
+```
+
+```rotctrld.hostname``` and ```rotctrld.port``` - is the hostname and port for rotctrld daemon.
+```rotctrld.timeout``` - timeout for connecting to rotctrld daemon.
+```rotator.tolerance``` - tolerance (degrees). If satellite leave the region, then the rotator will be adjusted to current satellite position.
+```rotator.cycleMillis``` - milliseconds between calculation satellite position.
