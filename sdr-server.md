@@ -17,6 +17,26 @@ Configuration is manual. Edit it at: ~/.r2cloud and add/change the following lin
 satellites.sdr=sdrserver
 ```
 
+Other parameters are:
+
+```
+sdr.devices=0
+sdr.device.0.minFrequency=100000000
+sdr.device.0.maxFrequency=1700000000
+sdr.device.0.ppm=0
+sdr.device.0.sdrserver.host=127.0.0.1
+sdr.device.0.sdrserver.port=8090
+#sdr.device.0.sdrserver.basepath=/tmp
+sdr.device.0.sdrserver.usegzip=false
+sdr.device.0.sdrserver.timeout=10000
+sdr.device.0.rotctrld.hostname=127.0.0.1
+sdr.device.0.rotctrld.port=4533
+sdr.device.0.rotctrld.timeout=10000
+sdr.device.0.rotator.tolerance=5
+sdr.device.0.rotator.cycleMillis=1000
+sdr.device.0.rotator.enabled=false
+```
+
 Switch unix user from root to pi for sdr-server service:
 
 ```
