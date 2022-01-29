@@ -17,9 +17,22 @@ Configuration is manual. Edit it at: ```~/.r2cloud``` and add the following line
 satellites.sdr=plutosdr
 ```
 
-This will override default sdr.
+This will override default sdr. Other parameters are:
 
-Don't forget to change the gain. RTL-SDR is working on much lower gain levels so it's better to change to 0.0 (auto) for PlutoSDR.
+```
+sdr.devices=0
+sdr.device.0.minFrequency=100000000
+sdr.device.0.maxFrequency=1700000000
+sdr.device.0.ppm=0
+# it's better to change to 0.0 (auto) for PlutoSDR
+sdr.device.0.rtlsdr.gain=45
+sdr.device.0.rotctrld.hostname=127.0.0.1
+sdr.device.0.rotctrld.port=4533
+sdr.device.0.rotctrld.timeout=10000
+sdr.device.0.rotator.tolerance=5
+sdr.device.0.rotator.cycleMillis=1000
+sdr.device.0.rotator.enabled=false
+```
 
 ## Results
 
