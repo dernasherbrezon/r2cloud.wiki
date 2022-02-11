@@ -1,5 +1,3 @@
-# How to start
-
 This guide will walkthrough on how to start your own r2cloud base station.
 
 ## Assemble station
