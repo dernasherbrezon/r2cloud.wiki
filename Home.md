@@ -4,8 +4,6 @@ This guide will walkthrough on how to start your own r2cloud base station.
 
 Go to the [[Bill-of-materials|Bill-of-materials]] page and get the required components. 
 
-Optionally configure [[rotator|Rotators]].
-
 ## Install software
 
 Go to the [README](https://github.com/dernasherbrezon/r2cloud#installation) and check "Installation" section. It will help setup required software.
@@ -23,7 +21,8 @@ If everything runs smoothly, then there is something else can be done:
 * Test additional combination of hardware/software.
 * Tune SDR parameters
 * Improve reception rate
-* Share the data with the rest of the world.
+* Share the data with the rest of the world
+* Consider adding [[rotator|Rotators]]
 
 ## Join community
 
