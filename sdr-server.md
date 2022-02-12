@@ -1,6 +1,7 @@
 [sdr-server](https://github.com/dernasherbrezon/sdr-server) is a high performant TCP server for rtl-sdr. It allows running multiple observations at the same time. With sdr-server it is possible to increase base station utilisation significantly. Prerequisites:
 * omni-directional antenna
 * rtl-sdr
+* no rotator
 
 ## Install
 
@@ -29,12 +30,6 @@ sdr.device.0.sdrserver.port=8090
 #sdr.device.0.sdrserver.basepath=/tmp
 sdr.device.0.sdrserver.usegzip=false
 sdr.device.0.sdrserver.timeout=10000
-sdr.device.0.rotctrld.hostname=127.0.0.1
-sdr.device.0.rotctrld.port=4533
-sdr.device.0.rotctrld.timeout=10000
-sdr.device.0.rotator.tolerance=5
-sdr.device.0.rotator.cycleMillis=1000
-sdr.device.0.rotator.enabled=false
 ```
 
 Switch unix user from root to pi for sdr-server service:
