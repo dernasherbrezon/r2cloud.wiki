@@ -1,4 +1,4 @@
-[r2server](https://r2server.ru) - is a web service for storing all data coming from r2cloud base stations. This service is especially useful for base station remote operation.
+[r2server](https://r2server.ru) - is a web service for storing and sharing the data coming from r2cloud base stations. This service is especially useful for base station remote operation.
 
 ## Getting started
 
@@ -39,3 +39,13 @@ If everything is configured correctly, then the base station will send the follo
 Metrics could be accessed from the "Configuration" -> "Base stations". They have the same data as in [r2cloud-ui](http://github.com/dernasherbrezon/r2cloud-ui).
 
 ![r2cloud metrics](images/r2server-metrics.png)
+
+## Sharing the data
+
+It is possible to share the data with satellite owners and scientists. r2server has several integrations:
+
+* [SatNOGS](https://satnogs.org/)
+* [Amsat TLM](https://www.amsat.org/tlm/leaderboard.php?id=0&db=FOXDB)
+* [Funcube warehouse](http://data.amsat-uk.org/registration)
+* [BME GND](https://gnd.bme.hu:8080/auth/register)
+* [r2weather](https://r2weather.ru/)
