@@ -22,7 +22,7 @@ There are different ways to solve:
 - Use SSD instead/alongside of SD card
 - Disable uninterested satellites. This could be done in r2cloud ui. Click on "Satellites" link at the top and de-select satellite.
 - Run second Rpi in parallel. Configure satellites transmitting on 13x Mhz, 14x Mhz on one Rpi and 43x Mhz on second Rpi.
-- Reduce retention count. Currently retention count is 2. This means r2cloud will store last 2 observations for each satellite. Add "scheduler.data.retention.count=2" property in ~/.r2cloud.
+- Configure [[retention policy|Configuration#retention]] for old observations.
  
 2. usb_claim_interface error
  
