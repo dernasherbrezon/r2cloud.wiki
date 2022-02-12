@@ -24,6 +24,7 @@ If everything runs smoothly, then there is something else can be done:
 * Share the data with the rest of the world
 * Consider adding [[rotator|Rotators]]
 * Use solar panels and optimise power consumption
+* Help tracking [[just launched satellites|Tracking-newly-launched-satellites]]
 
 ## Join community
 
