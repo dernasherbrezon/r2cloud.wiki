@@ -44,4 +44,4 @@ It is possible to completely disable auto updates. Or re-enable them back.
 
 ### Rotator configuration
 
-See more detailed [rotator configuration|Rotators] section.
+See more detailed [[rotator configuration|Rotators]] section.
