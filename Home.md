@@ -21,7 +21,7 @@ If everything runs smoothly, then there is something else can be done:
 * Test additional combination of hardware/software.
 * Tune SDR parameters
 * Improve reception rate
-* Share the data with the rest of the world
+* [[Share the data|r2server]] with the rest of the world
 * Consider adding [[rotator|Rotators]]
 * Use solar panels and optimise power consumption
 * Help tracking [[just launched satellites|Tracking-newly-launched-satellites]]
