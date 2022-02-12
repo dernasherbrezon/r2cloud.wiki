@@ -57,3 +57,14 @@ r2cloud supports 2 different data retention strategies:
 * Based on number of observations per satellite. ```scheduler.data.retention.count``` parameters controls how many observations to store for each satellite. ```scheduler.data.retention.raw.count``` controls how many raw data files store for each satellite. The raw data (I/Q) is the heaviest file in each observation. It might be used only for troubleshooting and demodulation by alternative tools. So keeping this number low will help significantly reduce disk usage. Once retention condition breached, r2cloud will find the oldest observation for particular satellite and delete it.
 * Based on total size taken by all observations of all satellites. ```scheduler.data.retention.maxSizeBytes``` parameter controls how many bytes all observations can occupy. This is parameter is much better than ```scheduler.data.retention.count```, since it doesn't depend on the number of satellites. It can cleanup old observations for not supported or decayed satellites. Once retention condition breached, r2cloud will find the oldest observation and delete it.
 
+### Custom SDR
+
+r2cloud supports several custom I/Q data sources:
+
+* [[rtl-sdr| RTL SDR]]
+* [[PlutoSDR| PlutoSDR]]
+* rtl-sdr via [[sdr-server|sdr-server]]
+* [[LoRa|LoRa]]
+
+LoRa receiver can work in parallel with RTL-SDR or PlutoSDR.
+
