@@ -30,4 +30,5 @@ LoRa-based observations don't have spectrum waterfall, because LoRa transceivers
 
 LoRa protocol is very sensitive and require much simple antenna. However LNA or rotator is recommended to archive best performance.
 
+<img width="822" alt="Screenshot 2022-01-26 at 14 46 01" src="https://user-images.githubusercontent.com/1614424/153721429-9b44ad9e-fd2e-46ea-85a6-817f7575399e.png">
 
