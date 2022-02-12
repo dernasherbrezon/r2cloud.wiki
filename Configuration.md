@@ -10,5 +10,38 @@ Automatic updates are not required, but highly recommended. New satellites are c
 
 <img width="399" alt="Screenshot 2022-02-11 at 23 39 21" src="https://user-images.githubusercontent.com/1614424/153685201-833159e5-7c6c-4b38-bc9c-5885b8a8eb4f.png">
 
+## General configuration
 
+General configuration can be accessed via "Configuration -> General" menu in the top right corner.
 
+<img width="663" alt="Screenshot 2022-02-11 at 23 44 43" src="https://user-images.githubusercontent.com/1614424/153685330-b1d28851-3839-4a16-b098-256d5dea75d2.png">
+
+This configuration contains some reasonable defaults, that can be changed.
+
+### Coordinates
+
+Latitude, Longitude - base station coordinates. Configured on the very first startup.
+
+### PPM
+
+"PPM type" and PPM control RTL-SDR "ppm" parameter. This parameter is used to compensate internal oscillator frequency drift. Some of new RTL-SDR dongles have very good oscillator and 0 or 1 is enough. Some old sticks might require either manual configuration or auto. Note: auto configuration is not really precise, so better find out PPM of your dongle and configure it manually.
+
+### Auto updates
+
+It is possible to completely disable auto updates. Or re-enable them back.
+
+### Auto scheduler parameters
+
+"Minimum elevation" and "Guaranteed elevation" parameters are used for finding relevant satellite observations. Defined in degrees. Some locations are not suitable for tracking satellites with a very low elevations. Or the signal might be too weak. Changing "Guaranteed elevation" to something bigger could improve reception rate. Of course total number of satellite passes will be much smaller.
+
+"Minimum elevation" controls degree at which satellite will be tracked by r2cloud.
+
+### RTL-SDR configuration
+
+"RTL-SDR gain" controls gain for RTL-SDR
+
+"Bias-t enabled" enable bias-t before each observation and disable after each observation. This will allow connecting LNA or BPF hardware in front of RTL-SDR and power them up via RTL-SDR.
+
+### Rotator configuration
+
+See more detailed [rotator configuration|Rotators] section.
