@@ -6,7 +6,7 @@ Go to the [[Bill-of-materials|Bill-of-materials]] page and get the required comp
 
 ## Install software
 
-Go to the [README](https://github.com/dernasherbrezon/r2cloud#installation) and check "Installation" section. It will help setup required software.
+Go to the [README](https://github.com/dernasherbrezon/r2cloud#installation) and check "Installation" section. After installation completes, r2cloud needs to [[be configured|Configuration]].
 
 ## Enjoy the result
 
