@@ -18,7 +18,7 @@ Run everything together for couple of days and check results. Observations are s
 
 If everything runs smoothly, then there is something else can be done:
 
-* Test additional combination of hardware/software.
+* Test additional [[combination of hardware/software|Configuration#custom-sdr]].
 * Tune SDR parameters
 * Improve reception rate
 * [[Share the data|r2server]] with the rest of the world
