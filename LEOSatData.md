@@ -8,7 +8,7 @@ Registration is open and available for everyone.
 
 Once account created, go to the "Configuration" -> "Base stations" menu.
 
-![LEOSatData base stations](images/r2server-basestation.png)
+<img width="1100" alt="LEOSatData base stations" src="https://user-images.githubusercontent.com/1614424/162629279-1e8818bf-8437-434b-9c4c-6e0ec5a87ad4.png">
 
 Click on "Submit" and add new base station.
 
