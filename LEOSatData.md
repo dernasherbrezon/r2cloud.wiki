@@ -12,13 +12,13 @@ Once account created, go to the "Configuration" -> "Base stations" menu.
 
 Click on "Submit" and add new base station.
 
-![add new base station](images/r2server-addbasestation.png)
+<img width="981" alt="add  new base station" src="https://user-images.githubusercontent.com/1614424/162629424-f3b25675-75f4-4c50-982a-2dcb2106d8c1.png">
 
 You can give any meaningful name for the base station and (optional) coordinates. Once base station created, it will be assigned an "Api Key". This is secret api key, which should NOT be shared with anyone. This api key will be used by the base station to send data to LEOSatData. 
 
-![LEOSatData api key](images/r2server-apikey.png)
+<img width="994" alt="LEOSatData api key" src="https://user-images.githubusercontent.com/1614424/162629452-077c24d9-5d0a-4fe3-93c6-109131b76eb9.png">
 
-Open r2cloud base station UI and go to the "Configuration" -> "LEOSatData"
+Go back to your r2cloud base station UI and navigate to the "Configuration" -> "LEOSatData"
 
 ![configure r2cloud](images/r2cloud-configure.png)
 
