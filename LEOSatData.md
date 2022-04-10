@@ -4,7 +4,7 @@
 
 Registration is open and available for everyone.
 
-![LEOSatData register](images/r2server-register.png)
+<img width="447" alt="LEOSatData register" src="https://user-images.githubusercontent.com/1614424/162629337-ebc4771a-27c1-4892-ba4e-420a875808d2.png">
 
 Once account created, go to the "Configuration" -> "Base stations" menu.
 
