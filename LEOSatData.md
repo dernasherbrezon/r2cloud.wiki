@@ -1,24 +1,24 @@
-[r2server](https://r2server.ru) - is a web service for storing and sharing the data coming from r2cloud base stations. This service is especially useful for base station remote operation.
+[LEOSatData](https://leosatdata.com) - is a web service for storing and sharing the data coming from r2cloud base stations. This service is especially useful for base station remote operation.
 
 ## Getting started
 
 Registration is open and available for everyone.
 
-![r2server register](images/r2server-register.png)
+![LEOSatData register](images/r2server-register.png)
 
 Once account created, go to the "Configuration" -> "Base stations" menu.
 
-![r2server base stations](images/r2server-basestation.png)
+![LEOSatData base stations](images/r2server-basestation.png)
 
 Click on "Submit" and add new base station.
 
 ![add new base station](images/r2server-addbasestation.png)
 
-You can give any meaningful name for the base station and (optional) coordinates. Once base station created, it will be assigned an "Api Key". This is secret api key, which should NOT be shared with anyone. This api key will be used by the base station to send data to r2server. 
+You can give any meaningful name for the base station and (optional) coordinates. Once base station created, it will be assigned an "Api Key". This is secret api key, which should NOT be shared with anyone. This api key will be used by the base station to send data to LEOSatData. 
 
-![r2server api key](images/r2server-apikey.png)
+![LEOSatData api key](images/r2server-apikey.png)
 
-Open r2cloud base station UI and go to the "Configuration" -> "R2Server"
+Open r2cloud base station UI and go to the "Configuration" -> "LEOSatData"
 
 ![configure r2cloud](images/r2cloud-configure.png)
 
@@ -42,10 +42,9 @@ Metrics could be accessed from the "Configuration" -> "Base stations". They have
 
 ## Sharing the data
 
-It is possible to share the data with satellite owners and scientists. r2server has several integrations:
+It is possible to share the data with satellite owners and scientists. LEOSatData has several integrations:
 
 * [SatNOGS](https://satnogs.org/)
 * [Amsat TLM](https://www.amsat.org/tlm/leaderboard.php?id=0&db=FOXDB)
 * [Funcube warehouse](http://data.amsat-uk.org/registration)
 * [BME GND](https://gnd.bme.hu:8080/auth/register)
-* [r2weather](https://r2weather.ru/)
