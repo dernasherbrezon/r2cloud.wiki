@@ -26,19 +26,15 @@ Enter an Api Key. Optionally select "Upload spectogram". This will slightly incr
 
 ## Daily usage
 
-If everything is configured correctly, then the base station will send the following data:
+If everything is configured correctly, then the base station will submit all observations:
 
-* Observations. Even if observation was not successful (i.e. no data), observation attempt will be uploaded. It will contain the same information as in [r2cloud-ui](http://github.com/dernasherbrezon/r2cloud-ui).
-* Metrics. 
-* (Optional) spectogram.
+* Their meta data like start time, end time, SDR parameters, TLE used &etc.
+* Demodulated data. If no data demodulated, then observation will still be uploaded.
+* Spectrogram of the raw IQ signal.
 
 ![observation](images/r2server-data.png)
 
 ![spectogram](images/r2server-spectogram.png)
-
-Metrics could be accessed from the "Configuration" -> "Base stations". They have the same data as in [r2cloud-ui](http://github.com/dernasherbrezon/r2cloud-ui).
-
-![r2cloud metrics](images/r2server-metrics.png)
 
 ## Sharing the data
 
