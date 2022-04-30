@@ -25,6 +25,7 @@ If everything runs smoothly, then there is something else can be done:
 * Consider adding [[rotator|Rotators]]
 * Use solar panels and optimise power consumption
 * Help tracking [[just launched satellites|Tracking-newly-launched-satellites]]
+* Use [[presentation mode|Presentation mode]] to show how satellites are tracked, what data can be received &etc
 
 ## Join community
 
