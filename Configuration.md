@@ -68,3 +68,10 @@ r2cloud supports several custom I/Q data sources:
 
 LoRa receiver can work in parallel with RTL-SDR or PlutoSDR.
 
+### Custom demodulator
+
+r2cloud supports 2 types of demodulators:
+
+* [jradio](https://github.com/dernasherbrezon/jradio)-based. This is default demodulator written in java. It supports: FSK, AFSK, BPSK, QPSK.
+* [[sdr-modem|sdr-modem]]. This is highly optimised demodulator written in C. It supports: FSK.
+
