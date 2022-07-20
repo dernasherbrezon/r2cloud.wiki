@@ -15,6 +15,18 @@ Configuration is manual. Edit ```~/.r2cloud``` file and add/change the following
 satellites.demod.GFSK=SDRMODEM
 ```
 
+Switch to file-based RX by editing the file:
+
+```
+sudo nano /etc/sdr-modem/config.conf
+```
+
+And update RX type:
+
+```
+rx_sdr_type="file"
+```
+
 ## Running on RaspberryPI
 
 Switch unix user from root to pi for sdr-modem service:
