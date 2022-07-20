@@ -46,7 +46,7 @@ Group=pi
 Make sure sdr-modem is running:
 
 ```
-sudo systemctl status sdr-modem
+sudo systemctl restart sdr-modem
 ```
 
 Restart r2cloud to pick-up new settings:
