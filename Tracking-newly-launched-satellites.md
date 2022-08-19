@@ -1,6 +1,6 @@
 Getting telemetry from the newly launched satellites is very important. This information can help satellite owners, enthusiasts and scientists quickly understand satellite status. This is especially important during first several days when satellite just launched. During that time satellite might experience sudden failures caused by the launch itself. For example, just after turning on the battery on the satellite might fail and radio communication might stop. Without realtime telemetry it will be unclear what caused the failure.
 
-r2cloud together with r2server supports tracking newly launched satellites. 
+r2cloud together with leosatdata supports tracking newly launched satellites. 
 
 ## How it works
 
