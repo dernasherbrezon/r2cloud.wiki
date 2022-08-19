@@ -4,7 +4,7 @@ r2cloud together with r2server supports tracking newly launched satellites.
 
 ## How it works
 
-1. New satellites will be configured at [r2server.ru](https://r2server.ru) by admin.
+1. New satellites will be configured at [leosatdata.com](https://leosatdata.com) by admin.
 
 <img width="1148" alt="Screenshot 2021-08-14 at 12 32 42" src="https://user-images.githubusercontent.com/1614424/129473579-c4a1eeca-36a7-4bd9-a073-3a2564457ce6.png">
 
@@ -18,16 +18,17 @@ r2cloud will periodically check if new satellites available. These satellites ha
 
 2. r2cloud will schedule observations with the top priority.
 
-3. r2cloud will share the observation with r2server
+3. r2cloud will share the observation with leosatdata.
 
 4. If satnogs integration configured, then the data will be shared using the temporary SatnogsID.
 
-5. Once the satellite is fully identified by celestrak and got NORAD ID, r2server admin will merge observations from temporarily R2CLOUD ID into NORAD ID.
+5. Once the satellite is fully identified by celestrak and got NORAD ID, leosatdata admin will merge observations from temporarily R2CLOUD ID into NORAD ID.
 
 ## How to enable
 
-1. Configure [r2server integration](https://github.com/dernasherbrezon/r2cloud/wiki/sdr-server).
+1. Configure [leosatdata integration](https://github.com/dernasherbrezon/r2cloud/wiki/LEOSatData).
 
 2. Check "New launches" and click "Save".
 
-<img width="1142" alt="Screenshot 2021-08-15 at 12 39 07" src="https://user-images.githubusercontent.com/1614424/129474426-63f8172d-9136-4d55-becd-3c88f41321f1.png">
+<img width="963" alt="Screenshot 2022-08-19 at 11 15 28" src="https://user-images.githubusercontent.com/1614424/185588799-b519d83f-9484-4c96-8b8d-0048a41fcbfe.png">
+
