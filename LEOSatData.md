@@ -18,9 +18,9 @@ You can give any meaningful name for the base station and (optional) coordinates
 
 <img width="994" alt="LEOSatData api key" src="https://user-images.githubusercontent.com/1614424/162629452-077c24d9-5d0a-4fe3-93c6-109131b76eb9.png">
 
-Go back to your r2cloud base station UI and navigate to the "Configuration" -> "LEOSatData"
+Go back to your r2cloud base station UI and navigate to the "Configuration" -> "Integrations"
 
-<img width="928" alt="r2cloud configuration" src="https://user-images.githubusercontent.com/1614424/162629671-5de570fe-25bc-43db-89f5-448183a7132e.png">
+<img width="963" alt="Screenshot 2022-08-19 at 11 15 28" src="https://user-images.githubusercontent.com/1614424/185587360-63a0eeb3-ba76-4624-bcfb-359372b92858.png">
 
 Enter an Api Key. Optionally select "Upload spectogram". This will slightly increase outgoing traffic from the base station, but could greatly help with result analysis.
 
