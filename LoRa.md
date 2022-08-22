@@ -1,6 +1,9 @@
-r2cloud supports LoRa-based communication. It uses [r2lora](https://github.com/dernasherbrezon/r2lora) to control LoRa transceiver on ESP32 boards. For more information about supported boards and how to install them please read [r2lora documentation](https://github.com/dernasherbrezon/r2lora/blob/main/README.md).
+r2cloud supports LoRa-based communication using [r2lora](https://github.com/dernasherbrezon/r2lora) or [lora-at](https://github.com/dernasherbrezon/lora-at) firmware.
 
-## Configure
+* [r2lora](https://github.com/dernasherbrezon/r2lora/blob/main/README.md) requires WiFi router configured somewhere nearby. It connects to WiFi network and starts the web server. **Pros**: ESP board can be installed anywhere within WiFi network range, doesn't depend on r2cloud installation. **Cons**: requires separate power supply and WiFi router. 
+* lora-at controls LoRa transceiver via AT commands. That means ESP board have to be connected to r2cloud using serial interface. **Pros**: no additional power supply, no WiFi or router, lower power consumption. **Cons**: ESP board must be installed alongside r2cloud.
+
+## Configure r2lora
 
 Edit user-specific configuration at ```~/.r2cloud``` and add the following lines:
 
@@ -23,6 +26,23 @@ r2lora.device.0.rotator.cycleMillis=
 ```r2lora.device.0.username``` and ```r2lora.device.0.password``` - mandatory username and password to access r2lora.
 
 It is possible to configure rotator for each LoRa device using [[Manual configuration|https://github.com/dernasherbrezon/r2cloud/wiki/Rotators#manual-configuration]].
+
+## Configure lora-at
+
+Edit user-specific configuration at ```~/.r2cloud``` and add the following lines:
+
+```
+loraat.devices=0
+loraat.device.0.port=/dev/ttyUSB0
+loraat.device.0.gain=
+loraat.device.0.rotctrld.hostname=
+loraat.device.0.rotctrld.port=
+loraat.device.0.rotctrld.timeout=
+loraat.device.0.rotator.tolerance=
+loraat.device.0.rotator.cycleMillis=
+```
+
+lora-at configuration is similar to r2lora above. The only difference is ```loraat.device.0.port``` - should be ESP device.
 
 ## Operations
 
