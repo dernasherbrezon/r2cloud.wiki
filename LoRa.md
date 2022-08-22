@@ -1,9 +1,12 @@
 r2cloud supports LoRa-based communication using [r2lora](https://github.com/dernasherbrezon/r2lora) or [lora-at](https://github.com/dernasherbrezon/lora-at) firmware.
 
-* [r2lora](https://github.com/dernasherbrezon/r2lora/blob/main/README.md) requires WiFi router configured somewhere nearby. It connects to WiFi network and starts the web server. **Pros**: ESP board can be installed anywhere within WiFi network range, doesn't depend on r2cloud installation. **Cons**: requires separate power supply and WiFi router. 
-* lora-at controls LoRa transceiver via AT commands. That means ESP board have to be connected to r2cloud using serial interface. **Pros**: no additional power supply, no WiFi or router, lower power consumption. **Cons**: ESP board must be installed alongside r2cloud.
+## r2lora
 
-## Configure r2lora
+[r2lora](https://github.com/dernasherbrezon/r2lora/blob/main/README.md) requires WiFi router configured somewhere nearby. It connects to WiFi network and starts the web server. **Pros**: ESP board can be installed anywhere within WiFi network range, doesn't depend on r2cloud installation. **Cons**: requires separate power supply and WiFi router. 
+
+![r2lora](https://user-images.githubusercontent.com/1614424/185870108-f5558da9-5572-430d-8581-3ff508d0ff92.png)
+
+### Configuration
 
 Edit user-specific configuration at ```~/.r2cloud``` and add the following lines:
 
@@ -27,7 +30,13 @@ r2lora.device.0.rotator.cycleMillis=
 
 It is possible to configure rotator for each LoRa device using [[Manual configuration|https://github.com/dernasherbrezon/r2cloud/wiki/Rotators#manual-configuration]].
 
-## Configure lora-at
+## lora-at
+
+lora-at controls LoRa transceiver via AT commands. That means ESP board have to be connected to r2cloud using serial interface. **Pros**: no additional power supply, no WiFi or router, lower power consumption. **Cons**: ESP board must be installed alongside r2cloud.
+
+![lora-at](https://user-images.githubusercontent.com/1614424/185870609-70f0e6d5-8f32-4128-be1d-d32e4e99c038.png)
+
+### Configuration
 
 Edit user-specific configuration at ```~/.r2cloud``` and add the following lines:
 
