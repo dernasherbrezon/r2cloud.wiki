@@ -57,7 +57,16 @@ lora-at configuration is similar to r2lora above. The only difference is ```lora
 
 lora-at can work in the low energy mode. In that mode ESP32 is in deep sleep most of the time and consume ~6nA. Periodically ESP32 wakes up and read the next observation via bluetooth using BLE profile (bluetooth low energy). r2cloud can schedule observations and implement that protocol to work over bluetooth. Currently it can expose GATT services via dbus/bluez. This is stack most commonly used in Linux.
 
-![Untitled Diagram-2](https://user-images.githubusercontent.com/1614424/215908594-6b257c2c-cd0d-4b22-b919-aaecb6a44b0d.svg)
+![lora deep sleep](https://user-images.githubusercontent.com/1614424/215908594-6b257c2c-cd0d-4b22-b919-aaecb6a44b0d.svg)
+
+Pros:
+* No need for wires. ESP32 can be installed remotely (~10m)
+* ESP32 can be powered via solar panels
+* No additional routers or cables needed
+Cons:
+* Only Linux is supported
+* r2cloud should have bluetooth module on board. Installed by default on all Raspberry PI
+
 
 ### Configuration
 
@@ -74,11 +83,13 @@ loraat.device.0.rotator.tolerance=
 loraat.device.0.rotator.cycleMillis=
 ```
 
-lora-at configuration is similar to r2lora above. The only difference is ```loraat.device.0.port``` - should be ESP device.
+After everything configured lora-at will start sending its battery status and bluetooth signal strength:
+
+<img width="827" alt="Screenshot 2022-12-27 at 10 23 45" src="https://user-images.githubusercontent.com/1614424/215909329-bdb7598a-4846-4d28-9f1f-8f37e4cccc27.png">
 
 ## Operations
 
-LoRa-based observations don't have spectrum waterfall, because LoRa transceivers return demodulated and decoded bytes, not the raw IQ file.
+LoRa-based observations don't have spectrum waterfall, because LoRa transceivers return demodulated and decoded bytes, not the raw IQ file. 
 
 LoRa protocol is very sensitive and require much simple antenna. However LNA or rotator is recommended to archive best performance.
 
