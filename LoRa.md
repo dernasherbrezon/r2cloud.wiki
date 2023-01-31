@@ -103,6 +103,8 @@ Where:
 * 10800000 - deep sleep period (milliseconds). ESP32 will periodically wake up to check new schedule or start observation. Whatever happens first
 * 30000 - inactivity timeout (milliseconds) before device will go to deep sleep cycle. In the deep sleep cycle it won't accept any AT commands and only hard reset will return to the main loop.
 
+More details can be found in the [lora-at documentation](https://github.com/dernasherbrezon/lora-at#supported-commands).
+
 After everything configured lora-at will start sending its battery status and bluetooth signal strength:
 
 <img width="827" alt="Screenshot 2022-12-27 at 10 23 45" src="https://user-images.githubusercontent.com/1614424/215909329-bdb7598a-4846-4d28-9f1f-8f37e4cccc27.png">
