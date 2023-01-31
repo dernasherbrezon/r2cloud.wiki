@@ -63,6 +63,7 @@ Pros:
 * No need for wires. ESP32 can be installed remotely (~10m)
 * ESP32 can be powered via solar panels
 * No additional routers or cables needed
+
 Cons:
 * Only Linux is supported
 * r2cloud should have bluetooth module on board. Installed by default on all Raspberry PI
