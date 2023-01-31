@@ -68,20 +68,39 @@ Cons:
 * r2cloud should have bluetooth module on board. Installed by default on all Raspberry PI
 
 
-### Configuration
+### r2cloud Configuration
 
 Edit user-specific configuration at ```~/.r2cloud``` and add the following lines:
 
 ```
-loraat.devices=0
-loraat.device.0.port=/dev/ttyUSB0
-loraat.device.0.gain=
-loraat.device.0.rotctrld.hostname=
-loraat.device.0.rotctrld.port=
-loraat.device.0.rotctrld.timeout=
-loraat.device.0.rotator.tolerance=
-loraat.device.0.rotator.cycleMillis=
+loraatble.devices=0
+loraatble.device.0.btaddress=78:dd:08:a3:a7:52
+loraatble.device.0.gain=0
+loraatble.device.0.rotctrld.hostname=
+loraatble.device.0.rotctrld.port=
+loraatble.device.0.rotctrld.timeout=
+loraatble.device.0.rotator.tolerance=
+loraatble.device.0.rotator.cycleMillis=
 ```
+
+### LoRa-AT configuration
+
+Connect ESP32 via USB to the Raspberry PI and configure using AT commands:
+
+```
+pio device monitor --port /dev/ttyUSB0 --baud 115200 --echo --filter esp32_exception_decoder
+```
+
+Enter deep sleep configuration:
+
+```
+AT+DSCONFIG=B8:27:EB:6C:7C:F8,10800000,30000
+```
+
+Where:
+* B8:27:EB:6C:7C:F8 - is the bluetooth address of the r2cloud device. Can be obtained using ```hciconfig``` command.
+* 10800000 - deep sleep period (milliseconds). ESP32 will periodically wake up to check new schedule or start observation. Whatever happens first
+* 30000 - inactivity timeout (milliseconds) before device will go to deep sleep cycle. In the deep sleep cycle it won't accept any AT commands and only hard reset will return to the main loop.
 
 After everything configured lora-at will start sending its battery status and bluetooth signal strength:
 
