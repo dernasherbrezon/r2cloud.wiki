@@ -57,7 +57,7 @@ lora-at configuration is similar to r2lora above. The only difference is ```lora
 
 lora-at can work in the low energy mode. In that mode ESP32 is in deep sleep most of the time and consume ~6nA. Periodically ESP32 wakes up and read the next observation via bluetooth using BLE profile (bluetooth low energy). r2cloud can schedule observations and implement that protocol to work over bluetooth. Currently it can expose GATT services via dbus/bluez. This is stack most commonly used in Linux.
 
-![Untitled Diagram](https://user-images.githubusercontent.com/1614424/215908488-bcaaca7f-5fc6-418e-822d-ffab26c9dc94.svg)
+![Untitled Diagram-2](https://user-images.githubusercontent.com/1614424/215908594-6b257c2c-cd0d-4b22-b919-aaecb6a44b0d.svg)
 
 ### Configuration
 
