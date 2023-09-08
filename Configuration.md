@@ -65,6 +65,7 @@ r2cloud supports several custom I/Q data sources:
 * [[PlutoSDR| PlutoSDR]]
 * rtl-sdr via [[sdr-server|sdr-server]]
 * [[LoRa|LoRa]]
+* [[SpyServer|spyserver]]
 
 LoRa receiver can work in parallel with RTL-SDR or PlutoSDR.
 
