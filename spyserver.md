@@ -48,9 +48,21 @@ WantedBy=multi-user.target
 
 Make sure SpyServer installed into ```/usr/bin/``` and configuration available at ```/etc/spyserver/spyserver.config```.
 
+3. Enable the service
+
+```
+sudo systemctl enable spyserver
+```
+
+4. Start
+
+```
+sudo systemctl restart spyserver
+```
+
 ## Configure
 
-r2cloud configuration is manual. Edit it at: ~/.r2cloud and add/change the following lines:
+Configure r2cloud at: ~/.r2cloud and add/change the following lines:
 
 ```
 spyserver.devices=0
