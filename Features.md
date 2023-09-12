@@ -4,6 +4,7 @@
 * [[PlutoSDR|PlutoSDR]]
 * AirSpy mini, AirSpy R2 via [[spyserver|spyserver]]
 * Raspberry PI (1,2,3,4)
+* Any Debian/Ubuntu compatible PC
 
 ## Supported software
 
