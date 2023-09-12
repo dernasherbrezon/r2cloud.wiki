@@ -61,3 +61,4 @@ Mostly coming from [[jradio|https://github.com/dernasherbrezon/jradio]]:
 * Parallel observations on multiple devices
 * Support [[rotators|Rotators]]
 * Resume observation on restart
+* Decode frames into JSON if appropriate decoder exist in jradio
