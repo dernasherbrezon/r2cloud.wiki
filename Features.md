@@ -1,75 +1,62 @@
-### Configuration
+## Supported hardware
 
- - base station
-   * lat
-   * lon
-   * auto-updates
- - single user - "admin":
-   * login - email
-   * password
- - DDNS
-   * NOIP
-      * username
-      * password
-      * domain
- - SSL
-   * domain 
+* [[RTL-SDR|RTL SDR]]
+* [[PlutoSDR|PlutoSDR]]
+* AirSpy mini, AirSpy R2 via [[spyserver|spyserver]]
+* Raspberry PI (1,2,3,4)
 
- 
-### Distribution
+## Supported software
 
- - base image with pre-installed components based on [pi-gen](https://github.com/dernasherbrezon/pi-gen)
- - further updates will be auto downloaded from shared apt repository
- 
-### Web UI
+* Raspbian OS
+* Ubuntu: bionic, focal. Other versions not tested, but most likely will work.
+* Debian: stretch, buster, bullseye. Other versions not tested, but most likely will work.
 
- - single admin user
+## Satellites
 
-### SSL
+* 303+ satellites
+* Mostly cubesats on low earth orbit
+* Weather satellites like Meteor-M 2-2 and NOAA
+* Support [[newly launched satellites|Tracking newly launched satellites]] via special integrations
 
- - User could setup hostname for external access
- - Local requests (from the same subnet) will work
- - By default self-signed certificate created
- - If host specified, then [Let's Encrypt](https://letsencrypt.org) certificate will be issued
-   * renew will be executed 1 week before expiration
-   * [acme4j](https://github.com/shred/acme4j) is used for communicating with letsencrypt.org
+## Modulation
 
-### Housekeeping
+* 2-FSK/GFSK/GMSK
+* BPSK
+* QPSK
+* APT
+* LoRa
 
- - output logs into journald
+## Framing
 
-### Status
+Mostly coming from [[jradio|https://github.com/dernasherbrezon/jradio]]:
 
- - monitor status:
-   * RAM total, RAM used
-   * Disk total, disk used
-   * Temperature (using '/opt/vc/bin/vcgencmd measure_temp' command)
-   * Load average 1m
- - draw time-based charts:
-   * last hour, week, month
+## Scheduling
 
+* Automatic
+* Fair schedule between different satellites
+* Observations are load-balanced between devices of the same type
+* Each device can be configured for a specific frequency range. Only observations of that range will be scheduled on that device
+* Parallel observations on a single device - [[sdr-server|sdr server]]
+* Minimum and guaranteed elevation when scheduling observations
 
-# Integrations
+## Web UI
 
- - if internet is not available, then data will be stored locally with configured retension period
- - once internet connection restored, data will be uploaded
+* Select satellites to listen
+* Configure integrations
+* Configure RTL-SDR device. Using multiple RTL-SDRs or devices of different type require manual configuration via file ~/.r2cloud
+* Can be controlled via REST API
+* Monitor health of the system
 
-### [r2server.ru](https://r2server.ru)
+## Housekeeping
 
- - configure secret API key to send data
- - each observation sent to r2cloud
+* (If configured) Reload list of satellites from SatNOGS and leosatdata.com every hour
+* Reload TLE from r4uab.ru, celestrak.org
+* Retry upload to leosatdata.com if integration is enabled
+* Retry decoding if terminated in emergency
+* Flexible retention to keep historical observations: based on number of observations or expected disk usage
 
-# Technologies
+## Observations
 
- - web ui: 
-   * Java SE Embedded profile compact1
-   * Web server: [nanohttpd](https://github.com/NanoHttpd/nanohttpd)
-   * UI: [vue.js](https://vuejs.org)
-   * SSL termination: [nginx](https://www.nginx.com)
-   * SSL: [Let's Encrypt](https://letsencrypt.org)
- - APT: [wxtoimg](http://www.wxtoimg.com)
- - RTL-SDR: [rtl-sdr](http://osmocom.org/projects/sdr/wiki/rtl-sdr)
- - logging: java.util.logging
- - monitoring:
-   * store data: lightweight (no xml support) version [rrd4j](https://github.com/dernasherbrezon/rrd4j-light)
-   * render data: [rrd4j-js](https://github.com/dernasherbrezon/rrd4j-js) and [flot](https://github.com/flot/flot) 
+* Parallel observations on multiple devices
+* Support [[rotators|Rotators]]
+* Resume observation on restart
