@@ -4,7 +4,7 @@ r2cloud supports LoRa-based communication using [lora-at](https://github.com/der
 
 In this mode lora-at connects to the WiFi network and starts the web server. **Pros**: ESP board can be installed anywhere within WiFi network range, doesn't depend on r2cloud installation. **Cons**: requires separate power supply and WiFi router. 
 
-![r2lora](https://user-images.githubusercontent.com/1614424/185870108-f5558da9-5572-430d-8581-3ff508d0ff92.png)
+![lora-at-wifi](https://github.com/dernasherbrezon/r2cloud/assets/1614424/0ca46945-96dc-4573-a0ca-63904a4d7646)
 
 ### Configuration
 
