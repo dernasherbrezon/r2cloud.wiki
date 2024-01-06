@@ -1,8 +1,8 @@
-r2cloud supports LoRa-based communication using [r2lora](https://github.com/dernasherbrezon/r2lora) or [lora-at](https://github.com/dernasherbrezon/lora-at) firmware.
+r2cloud supports LoRa-based communication using [lora-at](https://github.com/dernasherbrezon/lora-at). It can work in several modes
 
-## r2lora
+## lora-at-wifi
 
-[r2lora](https://github.com/dernasherbrezon/r2lora/blob/main/README.md) requires WiFi router configured somewhere nearby. It connects to WiFi network and starts the web server. **Pros**: ESP board can be installed anywhere within WiFi network range, doesn't depend on r2cloud installation. **Cons**: requires separate power supply and WiFi router. 
+In this mode lora-at connects to the WiFi network and starts the web server. **Pros**: ESP board can be installed anywhere within WiFi network range, doesn't depend on r2cloud installation. **Cons**: requires separate power supply and WiFi router. 
 
 ![r2lora](https://user-images.githubusercontent.com/1614424/185870108-f5558da9-5572-430d-8581-3ff508d0ff92.png)
 
@@ -11,22 +11,23 @@ r2cloud supports LoRa-based communication using [r2lora](https://github.com/dern
 Edit user-specific configuration at ```~/.r2cloud``` and add the following lines:
 
 ```
-r2lora.devices=0
-r2lora.device.0.hostport=192.168.1.19:80
-r2lora.device.0.username=
-r2lora.device.0.password=
-r2lora.device.0.rotctrld.hostname=
-r2lora.device.0.rotctrld.port=
-r2lora.device.0.rotctrld.timeout=
-r2lora.device.0.rotator.tolerance=
-r2lora.device.0.rotator.cycleMillis=
+loraatwifi.devices=0
+loraatwifi.device.0.host=lora-at.local
+loraatwifi.device.0.port=80
+loraatwifi.device.0.username=
+loraatwifi.device.0.password=
+loraatwifi.device.0.rotctrld.hostname=
+loraatwifi.device.0.rotctrld.port=
+loraatwifi.device.0.rotctrld.timeout=
+loraatwifi.device.0.rotator.tolerance=
+loraatwifi.device.0.rotator.cycleMillis=
 ```
 
-```r2lora.devices``` should contain comma-separated list of indexes to lora configurations. r2cloud can support any number of r2lora boards simultaneously. It will discover supported frequencies on each device and will schedule satellites that match the band. For example, it is possible to configure 2 LoRa boards for 433Mhz and 868Mhz frequency band and support all possible LoRa satellites. If 2 devices have the same frequency bands, then satellites will be scheduled in a round-robin fashion.
+```loraatwifi.devices``` should contain comma-separated list of indexes to lora configurations. r2cloud can support any number of boards simultaneously. It will discover supported frequencies on each device and will schedule satellites that match the band. For example, it is possible to configure 2 LoRa boards for 433Mhz and 868Mhz frequency band and support all possible LoRa satellites. If 2 devices have the same frequency bands, then satellites will be scheduled in a round-robin fashion.
 
-```r2lora.device.0.hostport``` - is a host and port assigned to the board.
-
-```r2lora.device.0.username``` and ```r2lora.device.0.password``` - mandatory username and password to access r2lora.
+```loraatwifi.device.0.host``` - is a host assigned to the board (default lora-at.local)
+```loraatwifi.device.0.port``` - is a port assigned to the board (default 80)
+```loraatwifi.device.0.username``` and ```loraatwifi.device.0.password``` - mandatory username and password to access.
 
 It is possible to configure rotator for each LoRa device using [[Manual configuration|https://github.com/dernasherbrezon/r2cloud/wiki/Rotators#manual-configuration]].
 
