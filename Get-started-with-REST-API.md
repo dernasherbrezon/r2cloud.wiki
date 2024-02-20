@@ -16,7 +16,7 @@ It should return JSON with access token:
 
 This access token should be used in further requests
 
-## Getting observation status
+## Getting all observations
 
 Getting the list of currently running observations and all past observations can be done using the following command:
 
