@@ -6,53 +6,11 @@ In this mode lora-at connects to the WiFi network and starts the web server. **P
 
 ![lora-at-wifi](https://github.com/dernasherbrezon/r2cloud/assets/1614424/0ca46945-96dc-4573-a0ca-63904a4d7646)
 
-### Configuration
-
-Edit user-specific configuration at ```~/.r2cloud``` and add the following lines:
-
-```
-loraatwifi.devices=0
-loraatwifi.device.0.host=lora-at.local
-loraatwifi.device.0.port=80
-loraatwifi.device.0.username=
-loraatwifi.device.0.password=
-loraatwifi.device.0.rotctrld.hostname=
-loraatwifi.device.0.rotctrld.port=
-loraatwifi.device.0.rotctrld.timeout=
-loraatwifi.device.0.rotator.tolerance=
-loraatwifi.device.0.rotator.cycleMillis=
-```
-
-```loraatwifi.devices``` should contain comma-separated list of indexes to lora configurations. r2cloud can support any number of boards simultaneously. It will discover supported frequencies on each device and will schedule satellites that match the band. For example, it is possible to configure 2 LoRa boards for 433Mhz and 868Mhz frequency band and support all possible LoRa satellites. If 2 devices have the same frequency bands, then satellites will be scheduled in a round-robin fashion.
-
-```loraatwifi.device.0.host``` - is a host assigned to the board (default lora-at.local)
-```loraatwifi.device.0.port``` - is a port assigned to the board (default 80)
-```loraatwifi.device.0.username``` and ```loraatwifi.device.0.password``` - mandatory username and password to access.
-
-It is possible to configure rotator for each LoRa device using [[Manual configuration|https://github.com/dernasherbrezon/r2cloud/wiki/Rotators#manual-configuration]].
-
 ## lora-at
 
 lora-at controls LoRa transceiver via AT commands. That means ESP board have to be connected to r2cloud using serial interface. **Pros**: no additional power supply, no WiFi or router, lower power consumption. **Cons**: ESP board must be installed alongside r2cloud.
 
 ![lora-at](https://github.com/dernasherbrezon/r2cloud/assets/1614424/2ff97d86-8edd-4b77-b76b-db86602d1337)
-
-### Configuration
-
-Edit user-specific configuration at ```~/.r2cloud``` and add the following lines:
-
-```
-loraat.devices=0
-loraat.device.0.port=/dev/ttyUSB0
-loraat.device.0.gain=
-loraat.device.0.rotctrld.hostname=
-loraat.device.0.rotctrld.port=
-loraat.device.0.rotctrld.timeout=
-loraat.device.0.rotator.tolerance=
-loraat.device.0.rotator.cycleMillis=
-```
-
-lora-at configuration is similar to r2lora above. The only difference is ```loraat.device.0.port``` - should be ESP device.
 
 ## lora-at-ble
 
@@ -84,22 +42,6 @@ Cons:
 * Only Linux is supported
 * r2cloud should have bluetooth module on board. Installed by default on all Raspberry PI
 * ESP32 consume more energy because bluetooth server must always be up
-
-
-### r2cloud Configuration
-
-Edit user-specific configuration at ```~/.r2cloud``` and add the following lines:
-
-```
-loraatble.devices=0
-loraatble.device.0.btaddress=78:dd:08:a3:a7:52
-loraatble.device.0.gain=0
-loraatble.device.0.rotctrld.hostname=
-loraatble.device.0.rotctrld.port=
-loraatble.device.0.rotctrld.timeout=
-loraatble.device.0.rotator.tolerance=
-loraatble.device.0.rotator.cycleMillis=
-```
 
 ### LoRa-AT configuration
 
