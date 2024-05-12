@@ -69,6 +69,22 @@ Cons:
 * Only Linux is supported
 * r2cloud should have bluetooth module on board. Installed by default on all Raspberry PI
 
+## lora-at-blec
+
+lora-at can be controlled via bluetooth. In that mode ESP32 start bluetooth server and listen for incoming requests. r2cloud creates BLE client and schedule observations by writing data to specific BLE characteristics. BLE client connects to ESP32 server via dbus/bluez. This is stack most commonly used in Linux.
+
+![lora deep sleep](https://user-images.githubusercontent.com/1614424/215908594-6b257c2c-cd0d-4b22-b919-aaecb6a44b0d.svg)
+
+Pros:
+* No need for wires. ESP32 can be installed remotely (~10m)
+* ESP32 can expose additional BLE characteristics like battery level and solar panel parameters
+* No additional routers or cables needed
+
+Cons:
+* Only Linux is supported
+* r2cloud should have bluetooth module on board. Installed by default on all Raspberry PI
+* ESP32 consume more energy because bluetooth server must always be up
+
 
 ### r2cloud Configuration
 
