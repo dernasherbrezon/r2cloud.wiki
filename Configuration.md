@@ -50,13 +50,6 @@ See more detailed [[rotator configuration|Rotators]] section.
 
 Web UI has some basic configuration parameters. For advanced configuration, a special ```~/.r2cloud``` file should be manually edited. It contains user-specific overrides for system parameters, which can be found at ```r2cloud/etc/config-prod.properties```.
 
-### Retention
-
-r2cloud retention has 2 major parameters:
-
-* ```scheduler.data.retention.maxSizeBytes``` - how many bytes all observations can occupy. This will include raw I/Q files, decoded satellite data, meta information &etc
-* ```scheduler.data.retention.raw.count``` - how many raw I/Q files to store across all observations. I/Q files can be used for manual analysis of the signal and can be downloaded as sigmf-data.
-
 ### Custom SDR
 
 r2cloud supports several custom I/Q data sources:
