@@ -37,7 +37,7 @@ This normally happen if something else is using rtl. Check if no other software 
 - Satnogs adds grid square to your callsign while saving observation. Make sure you're using it while quering their API. For example: https://db.satnogs.org/api/telemetry/?satellite=&app_source=&observer=M7RED-LO33sr&transmitter=&start=&end=
 - Only telemetry uploaded to Satnogs via SiDS protocol. Weather satellites are not supported
  
-2. I'm seeing observations in r2cloud, but not in r2server.ru
+2. I'm seeing observations in r2cloud, but not in leosatdata.com
  
 - Check logs for specific satellite. Grep using Norad id. For example:
  
