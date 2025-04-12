@@ -14,7 +14,7 @@ Restart the station to pick up new satellites. Optionally satellites will be aut
 
 Go to "Schedule" and check for any new satellites. They can be manually selected for auto-scheduler.
 
-<img width="948" alt="Screenshot 2022-08-19 at 11 32 22" src="https://user-images.githubusercontent.com/1614424/185590052-520cb551-d214-495c-be7c-b5744d294a8a.png">
+<img width="1143" alt="Screenshot 2025-04-12 at 18 28 14" src="https://github.com/user-attachments/assets/79961b0b-4b58-4b62-ab43-dca5d080601f" />
 
 NOTE: 
 Some satellites can't be scheduled due to:
