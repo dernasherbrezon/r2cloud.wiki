@@ -62,14 +62,8 @@ sudo systemctl restart spyserver
 
 ## Configure
 
-Configure r2cloud at: ~/.r2cloud and add/change the following lines:
+Can be configured under Configuration -> Devices menu:
 
-```
-spyserver.devices=0
-spyserver.timeout=10000
-spyserver.device.0.host=localhost
-spyserver.device.0.port=5555
-spyserver.device.0.gain=20
-```
+<img width="1139" alt="Screenshot 2025-04-12 at 18 48 33" src="https://github.com/user-attachments/assets/90885724-283c-4a02-bef1-2f0ddcbcee78" />
 
-Pay attention to the "gain" parameter. r2cloud supports both RTL-SDR and AirSpy via SpyServer. They support different gain settings.
+Note: Pay attention to the "gain" parameter. r2cloud supports both RTL-SDR and AirSpy via SpyServer. They support different gain settings.
