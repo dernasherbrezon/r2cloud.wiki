@@ -12,7 +12,7 @@ Go to the [README](https://github.com/dernasherbrezon/r2cloud#installation) and 
 
 Run everything together for couple of days and check results. Observations are scheduled automatically, you can select the required satellites from the list:
 
-![Screen Shot 2020-06-09 at 4 23 24 PM](https://user-images.githubusercontent.com/1614424/84168487-5efdbb00-aa6f-11ea-8fa9-0285866cdc76.png)
+<img width="1050" alt="Screenshot 2025-04-12 at 18 03 49" src="https://github.com/user-attachments/assets/c766df6f-548a-4b57-9e19-81a59c7372b7" />
 
 ## Operate the station
 
