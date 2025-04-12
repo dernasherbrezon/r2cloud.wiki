@@ -40,9 +40,9 @@ Once the daemon is running, configure r2cloud
 
 ## UI configuration
 
-It is possible to configure default rotator for rtl-sdr 0 via GUI. Go to Configuration -> General
+It is possible to configure default rotator for rtl-sdr 0 via GUI. Go to device configuration and select ```Antenna Type=Directional```:
 
-![Screen Shot 2020-06-09 at 4 53 50 PM](https://user-images.githubusercontent.com/1614424/84170652-d0d70400-aa71-11ea-9fc6-95137cc34fc8.png)
+<img width="772" alt="Screenshot 2025-04-12 at 18 23 41" src="https://github.com/user-attachments/assets/55ccaff2-7be2-458f-83bc-7b8361f07167" />
 
 Set correct host and port of rotctrld, check "Enabled" and click "Save".
 
