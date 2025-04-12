@@ -12,25 +12,9 @@ sudo apt-get install sdr-server
 
 ## Configure
 
-Configuration is manual. Edit it at: ~/.r2cloud and add/change the following line:
+Can be configured as any other SDR device under Configuration -> Devices menu:
 
-```
-satellites.sdr=sdrserver
-```
-
-Other parameters are:
-
-```
-sdr.devices=0
-sdr.device.0.minFrequency=100000000
-sdr.device.0.maxFrequency=1700000000
-sdr.device.0.ppm=0
-sdr.device.0.sdrserver.host=127.0.0.1
-sdr.device.0.sdrserver.port=8090
-#sdr.device.0.sdrserver.basepath=/tmp
-sdr.device.0.sdrserver.usegzip=false
-sdr.device.0.sdrserver.timeout=10000
-```
+<img width="764" alt="Screenshot 2025-04-12 at 18 31 08" src="https://github.com/user-attachments/assets/4752b3d9-de14-4267-a736-d9a17e1fd34d" />
 
 Switch unix user from root to pi for sdr-server service:
 
