@@ -14,53 +14,39 @@ Automatic updates are not required, but highly recommended. New satellites are c
 
 General configuration can be accessed via "Configuration -> General" menu in the top right corner.
 
-<img width="663" alt="Screenshot 2022-02-11 at 23 44 43" src="https://user-images.githubusercontent.com/1614424/153685330-b1d28851-3839-4a16-b098-256d5dea75d2.png">
+<img width="774" alt="Screenshot 2025-04-12 at 18 07 10" src="https://github.com/user-attachments/assets/421638d7-439b-4db5-b9e0-8b343cf0ebef" />
 
 This configuration contains some reasonable defaults, that can be changed.
 
 ### Coordinates
 
-Latitude, Longitude - base station coordinates. Configured on the very first startup.
-
-### PPM
-
-"PPM type" and PPM control RTL-SDR "ppm" parameter. This parameter is used to compensate internal oscillator frequency drift. Some of new RTL-SDR dongles have very good oscillator and 0 or 1 is enough. Some old sticks might require either manual configuration or auto. Note: auto configuration is not really precise, so better find out PPM of your dongle and configure it manually.
+Latitude, Longitude - base station coordinates. Configured on the very first startup. Alternatively can be read from GPS. Currently only linux GPSD is supported.
 
 ### Auto updates
 
 It is possible to completely disable auto updates. Or re-enable them back.
 
-### Auto scheduler parameters
+### Retention and housekeeping
 
-"Minimum elevation" and "Guaranteed elevation" parameters are used for finding relevant satellite observations. Defined in degrees. Some locations are not suitable for tracking satellites with a very low elevations. Or the signal might be too weak. Changing "Guaranteed elevation" to something bigger could improve reception rate. Of course total number of satellite passes will be much smaller.
-
-"Minimum elevation" controls degree at which satellite will be tracked by r2cloud.
-
-### RTL-SDR configuration
-
-"RTL-SDR gain" controls gain for RTL-SDR
-
-"Bias-t enabled" enable bias-t before each observation and disable after each observation. This will allow connecting LNA or BPF hardware in front of RTL-SDR and power them up via RTL-SDR.
-
-### Rotator configuration
-
-See more detailed [[rotator configuration|Rotators]] section.
+r2cloud can keep track of disk space taken by observations. I/Q files are the biggest space consumer and can be tweaked separately from the rest of observations. They can be used for troubleshooting and processing by other tools. 
 
 ## Advanced configuration
 
 Web UI has some basic configuration parameters. For advanced configuration, a special ```~/.r2cloud``` file should be manually edited. It contains user-specific overrides for system parameters, which can be found at ```r2cloud/etc/config-prod.properties```.
 
-### Custom SDR
+### Change observations location
 
-r2cloud supports several custom I/Q data sources:
+In some cases, the root partition may have limited disk space, or the main disk may be too slow (e.g., when using a Raspberry Pi). In such situations, it's recommended to use a separate disk for storing observation data.
 
-* [[rtl-sdr| RTL SDR]]
-* [[PlutoSDR| PlutoSDR]]
-* rtl-sdr via [[sdr-server|sdr-server]]
-* [[LoRa|LoRa]]
-* [[SpyServer|spyserver]]
+If the disk is mounted under /mnt/disk, you can update the configuration as follows:
 
-LoRa receiver can work in parallel with RTL-SDR or PlutoSDR.
+```
+server.tmp.directory=/mnt/disk/r2cloud
+satellites.basepath.location=/mnt/disk/r2cloud/satellites
+server.static.location=/mnt/disk/r2cloud
+```
+
+Make sure the ```/mnt/disk/r2cloud``` directory exists and that the ```pi``` user has write permissions to it.
 
 ### Custom demodulator
 
