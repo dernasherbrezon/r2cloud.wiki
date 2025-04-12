@@ -11,28 +11,9 @@ sudo apt-get install plutosdr
 
 ## Configure
 
-Configuration is manual. Edit it at: ```~/.r2cloud``` and add the following line:
+Can be configured under Configuration -> Devices menu:
 
-```
-satellites.sdr=plutosdr
-```
-
-This will override default sdr. Other parameters are:
-
-```
-sdr.devices=0
-sdr.device.0.minFrequency=100000000
-sdr.device.0.maxFrequency=1700000000
-sdr.device.0.ppm=0
-# it's better to change to 0.0 (auto) for PlutoSDR
-sdr.device.0.rtlsdr.gain=45
-sdr.device.0.rotctrld.hostname=127.0.0.1
-sdr.device.0.rotctrld.port=4533
-sdr.device.0.rotctrld.timeout=10000
-sdr.device.0.rotator.tolerance=5
-sdr.device.0.rotator.cycleMillis=1000
-sdr.device.0.rotator.enabled=false
-```
+<img width="761" alt="Screenshot 2025-04-12 at 18 46 11" src="https://github.com/user-attachments/assets/17c2c9d0-ff56-48a9-96f7-af3dc5cab594" />
 
 ## Results
 
